@@ -1,0 +1,10 @@
+# 데이터 (torchvision이 자동 다운로드)
+data/
+*.tar.gz
+
+# 결과 묶음
+*.zip
+
+# 파이썬, 노트북 임시 파일
+__pycache__/
+.ipynb_checkpoints/

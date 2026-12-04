@@ -1,0 +1,2 @@
+condition,kind,param,image_rank,image_index,true_label,pred_label,seed_used,final_loss,mse,psnr,ssim,label_acc,success,comm_bytes,comm_ratio,time_sec
+none,none,,1,4,1,1,7,156.3268280029297,0.3128602206707001,5.046496321830894,0.008466213941574097,1.0,False,63304,1.0,25.49769902229309
